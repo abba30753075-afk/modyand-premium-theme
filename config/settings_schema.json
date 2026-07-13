@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Colors",
+    "settings": [
+      {
+        "type": "color",
+        "id": "primary_color",
+        "label": "Primary Color",
+        "default": "#2c2c2c"
+      },
+      {
+        "type": "color",
+        "id": "accent_color",
+        "label": "Accent Color",
+        "default": "#c8aa8c"
+      },
+      {
+        "type": "color",
+        "id": "background_color",
+        "label": "Background Color",
+        "default": "#f9f7f4"
+      }
+    ]
+  },
+  {
+    "name": "Typography",
+    "settings": [
+      {
+        "type": "text",
+        "id": "brand_name",
+        "label": "Brand Name",
+        "default": "MODYAND"
+      },
+      {
+        "type": "text",
+        "id": "tagline",
+        "label": "Brand Tagline",
+        "default": "Innovation That Simplifies Your World"
+      }
+    ]
+  },
+  {
+    "name": "Hero Section",
+    "settings": [
+      {
+        "type": "text",
+        "id": "hero_title",
+        "label": "Hero Title",
+        "default": "Innovation That Simplifies Your World"
+      },
+      {
+        "type": "textarea",
+        "id": "hero_subtitle",
+        "label": "Hero Subtitle",
+        "default": "Premium tech designed for those who refuse to compromise."
+      },
+      {
+        "type": "text",
+        "id": "hero_cta_text",
+        "label": "CTA Button Text",
+        "default": "Explore Collection"
+      }
+    ]
+  },
+  {
+    "name": "Trust Signals",
+    "settings": [
+      {
+        "type": "text",
+        "id": "guarantee_text",
+        "label": "Guarantee Text",
+        "default": "30-Day Money-Back Guarantee"
+      },
+      {
+        "type": "text",
+        "id": "shipping_text",
+        "label": "Shipping Text",
+        "default": "Free Shipping Australia-wide"
+      }
+    ]
+  }
+]

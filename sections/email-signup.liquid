@@ -1,0 +1,65 @@
+<section class="email-section">
+  <div class="email-container">
+    <div class="email-copy">
+      <h2>{{ section.settings.title }}</h2>
+      <p>{{ section.settings.description }}</p>
+      <ul class="email-benefits">
+        <li>Early access to new collections (3-5 days before public launch)</li>
+        <li>Exclusive member discounts and flash sales</li>
+        <li>Setup guides and pro tips from our engineers</li>
+        <li>Free priority shipping on all orders</li>
+      </ul>
+    </div>
+    <form class="email-form" onsubmit="handleEmailSignup(event)">
+      <input type="email" placeholder="your@email.com" required>
+      <button type="submit">{{ section.settings.button_text }}</button>
+      <p style="font-size: 11px; color: #999; text-align: center; margin-top: 8px;">No spam, ever. Unsubscribe with one click.</p>
+    </form>
+  </div>
+</section>
+
+<script>
+  function handleEmailSignup(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('button');
+    const originalText = btn.textContent;
+    btn.textContent = '✓ Check Your Email';
+    btn.style.background = '#c8aa8c';
+    setTimeout(() => {
+      btn.textContent = originalText;
+      btn.style.background = '#2c2c2c';
+      e.target.reset();
+    }, 3000);
+  }
+</script>
+
+{% schema %}
+{
+  "name": "Email Signup",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "Stay Ahead of Innovation"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "Get exclusive early access to new products, insider tips for maximizing your tech, and members-only discounts up to 20%."
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "Unlock Member Access"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Email Signup"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,63 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero-section",
+      "settings": {
+        "title": "Innovation That Simplifies Your World",
+        "subtitle": "Premium tech designed for those who refuse to compromise.",
+        "cta_text": "Explore Collection",
+        "cta_link": "/collections/all"
+      }
+    },
+    "pillars": {
+      "type": "value-pillars",
+      "settings": {
+        "pillar_1_icon": "⚡",
+        "pillar_1_title": "Engineered Excellence",
+        "pillar_1_text": "Each product undergoes rigorous testing to deliver premium performance you can feel on day one.",
+        "pillar_2_icon": "🛡️",
+        "pillar_2_title": "Backed by Confidence",
+        "pillar_2_text": "30-day money-back guarantee. If it doesn't exceed your expectations, return it hassle-free.",
+        "pillar_3_icon": "🚀",
+        "pillar_3_title": "Trusted by Thousands",
+        "pillar_3_text": "Join 5,000+ Australians who've upgraded their everyday with Modyand innovation."
+      }
+    },
+    "featured_product": {
+      "type": "featured-product",
+      "settings": {
+        "product": "MODYAND 12V Electric Cooler",
+        "badge_text": "FEATURED",
+        "description": "Never buy ice again. This precision-engineered cooler maintains perfect temperature anywhere—camp, road trips, or your backyard."
+      }
+    },
+    "products_collection": {
+      "type": "products-grid",
+      "settings": {
+        "title": "Our Collections",
+        "subtitle": "Handpicked innovations for wellness, mobility, and smart living",
+        "products_limit": 4
+      }
+    },
+    "social_proof": {
+      "type": "social-proof",
+      "settings": {
+        "stat_1": "4.9★",
+        "stat_1_label": "Average Rating from 2,800+ Reviews",
+        "stat_2": "98%",
+        "stat_2_label": "Customers Would Recommend",
+        "stat_3": "30-Day",
+        "stat_3_label": "Money-Back Guarantee"
+      }
+    },
+    "email_capture": {
+      "type": "email-signup",
+      "settings": {
+        "title": "Stay Ahead of Innovation",
+        "description": "Get exclusive early access to new products, insider tips for maximizing your tech, and members-only discounts up to 20%.",
+        "button_text": "Unlock Member Access"
+      }
+    }
+  },
+  "order": ["hero", "pillars", "featured_product", "products_collection", "social_proof", "email_capture"]
+}

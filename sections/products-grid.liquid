@@ -1,0 +1,61 @@
+<section class="products-section">
+  <h2 class="section-title">{{ section.settings.title }}</h2>
+  <p class="section-subtitle">{{ section.settings.subtitle }}</p>
+
+  <div class="products-grid">
+    {% for product in collections.all.products limit: section.settings.products_limit %}
+      <div class="product-card">
+        <div class="product-image">
+          {% if product.featured_image %}
+            <img src="{{ product.featured_image.src | img_url: '400x400' }}" alt="{{ product.title }}">
+          {% else %}
+            📦
+          {% endif %}
+        </div>
+        <div class="product-info">
+          <div class="product-tag">{{ product.type }}</div>
+          <h3 class="product-name">{{ product.title }}</h3>
+          <p class="product-desc">{{ product.description | strip_html | truncatewords: 15 }}</p>
+          <div class="product-footer">
+            <span class="product-price">${{ product.price | money_without_currency }}</span>
+            <a href="{{ product.url }}" class="product-btn">Shop Now</a>
+          </div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Products Grid",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "Our Collections"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Section Subtitle",
+      "default": "Handpicked innovations for wellness, mobility, and smart living"
+    },
+    {
+      "type": "range",
+      "id": "products_limit",
+      "label": "Number of Products",
+      "min": 1,
+      "max": 12,
+      "step": 1,
+      "default": 4
+    }
+  ],
+  "presets": [
+    {
+      "name": "Products Grid"
+    }
+  ]
+}
+{% endschema %}

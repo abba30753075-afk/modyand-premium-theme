@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_description | escape }}">
+  {{ content_for_header }}
+  <link rel="stylesheet" href="{{ 'premium-styles.css' | asset_url }}">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-title">{{ shop.name }}</a>
+      <nav class="site-nav">
+        {% for link in linklists.main-menu.links %}
+          <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+        {% endfor %}
+      </nav>
+      <div class="header-right">
+        <div class="trust-badge">✓ Free Shipping • 30-Day Guarantee</div>
+        <a href="/cart" class="cart-link">🛒 ({{ cart.item_count }})</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main role="main">
+    {% if template == 'index' %}
+      {% section 'hero-section' %}
+      {% section 'value-pillars' %}
+      {% section 'featured-product' %}
+      {% section 'products-grid' %}
+      {% section 'social-proof' %}
+      {% section 'email-signup' %}
+    {% else %}
+      {{ content_for_layout }}
+    {% endif %}
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4>About {{ shop.name }}</h4>
+        <p>Born from a passion for innovation and everyday elegance. We design tools that solve real problems—then engineer them to last.</p>
+        <p style="margin-top: 16px; font-size: 12px; color: #999;">Melbourne, Australia</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        {% for link in linklists.footer.links %}
+          <a href="{{ link.url }}">{{ link.title }}</a>
+        {% endfor %}
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="/pages/contact">Contact Us</a>
+        <a href="/pages/faq">FAQ</a>
+        <a href="/policies/refund-policy">Returns & Warranty</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="/policies/privacy-policy">Privacy Policy</a>
+        <a href="/policies/terms-of-service">Terms & Conditions</a>
+        <a href="/policies/shipping-policy">Shipping Policy</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-badges">
+        <span class="badge-footer">✓ 30-Day Guarantee</span>
+        <span class="badge-footer">🚚 Free Shipping AU</span>
+        <span class="badge-footer">🛡️ Secure Checkout</span>
+        <span class="badge-footer">📱 24/7 Support</span>
+      </div>
+      <p>© {{ 'now' | date: '%Y' }} {{ shop.name }}. All rights reserved. Engineered in Melbourne, shipped worldwide.</p>
+    </div>
+  </footer>
+
+  <script src="{{ 'premium-script.js' | asset_url }}" defer></script>
+</body>
+</html>

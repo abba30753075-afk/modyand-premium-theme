@@ -1,0 +1,64 @@
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <h1>{{ section.settings.title }}</h1>
+      <p>{{ section.settings.subtitle }}</p>
+      <div class="hero-ctas">
+        <a href="{{ section.settings.cta_link }}" class="btn btn-primary">{{ section.settings.cta_text }}</a>
+        <button class="btn btn-secondary" onclick="scrollToSection('featured_product')">Watch Demo</button>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-showcase">🎧</div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #3d3d3d 0%, #2c2c2c 50%, #4a4a4a 100%);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+    overflow: hidden;
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Hero Section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Innovation That Simplifies Your World"
+    },
+    {
+      "type": "textarea",
+      "id": "subtitle",
+      "label": "Subheading",
+      "default": "Premium tech designed for those who refuse to compromise."
+    },
+    {
+      "type": "text",
+      "id": "cta_text",
+      "label": "Button Text",
+      "default": "Explore Collection"
+    },
+    {
+      "type": "url",
+      "id": "cta_link",
+      "label": "Button Link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero"
+    }
+  ]
+}
+{% endschema %}

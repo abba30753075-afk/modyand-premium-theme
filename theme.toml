@@ -1,0 +1,8 @@
+name = "MODYAND Premium"
+description = "Premium theme for MODYAND - Professional tech & wellness products"
+author = "MODYAND Design Studio"
+
+[theme]
+name = "MODYAND Premium"
+id = 123456789
+role = "main"

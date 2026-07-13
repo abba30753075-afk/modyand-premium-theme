@@ -1,0 +1,83 @@
+<section class="pillars">
+  <div class="pillars-grid">
+    <div class="pillar">
+      <div class="pillar-icon">{{ section.settings.pillar_1_icon }}</div>
+      <h3>{{ section.settings.pillar_1_title }}</h3>
+      <p>{{ section.settings.pillar_1_text }}</p>
+    </div>
+    <div class="pillar">
+      <div class="pillar-icon">{{ section.settings.pillar_2_icon }}</div>
+      <h3>{{ section.settings.pillar_2_title }}</h3>
+      <p>{{ section.settings.pillar_2_text }}</p>
+    </div>
+    <div class="pillar">
+      <div class="pillar-icon">{{ section.settings.pillar_3_icon }}</div>
+      <h3>{{ section.settings.pillar_3_title }}</h3>
+      <p>{{ section.settings.pillar_3_text }}</p>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Value Pillars",
+  "settings": [
+    {
+      "type": "text",
+      "id": "pillar_1_icon",
+      "label": "Pillar 1 Icon",
+      "default": "⚡"
+    },
+    {
+      "type": "text",
+      "id": "pillar_1_title",
+      "label": "Pillar 1 Title",
+      "default": "Engineered Excellence"
+    },
+    {
+      "type": "textarea",
+      "id": "pillar_1_text",
+      "label": "Pillar 1 Description"
+    },
+    {
+      "type": "text",
+      "id": "pillar_2_icon",
+      "label": "Pillar 2 Icon",
+      "default": "🛡️"
+    },
+    {
+      "type": "text",
+      "id": "pillar_2_title",
+      "label": "Pillar 2 Title",
+      "default": "Backed by Confidence"
+    },
+    {
+      "type": "textarea",
+      "id": "pillar_2_text",
+      "label": "Pillar 2 Description"
+    },
+    {
+      "type": "text",
+      "id": "pillar_3_icon",
+      "label": "Pillar 3 Icon",
+      "default": "🚀"
+    },
+    {
+      "type": "text",
+      "id": "pillar_3_title",
+      "label": "Pillar 3 Title",
+      "default": "Trusted by Thousands"
+    },
+    {
+      "type": "textarea",
+      "id": "pillar_3_text",
+      "label": "Pillar 3 Description"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Value Pillars"
+    }
+  ]
+}
+{% endschema %}

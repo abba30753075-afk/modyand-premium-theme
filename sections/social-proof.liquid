@@ -1,0 +1,65 @@
+<section class="proof-section">
+  <div class="proof-grid">
+    <div class="proof-item">
+      <div class="proof-stat">{{ section.settings.stat_1 }}</div>
+      <div class="proof-label">{{ section.settings.stat_1_label }}</div>
+    </div>
+    <div class="proof-item">
+      <div class="proof-stat">{{ section.settings.stat_2 }}</div>
+      <div class="proof-label">{{ section.settings.stat_2_label }}</div>
+    </div>
+    <div class="proof-item">
+      <div class="proof-stat">{{ section.settings.stat_3 }}</div>
+      <div class="proof-label">{{ section.settings.stat_3_label }}</div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Social Proof",
+  "settings": [
+    {
+      "type": "text",
+      "id": "stat_1",
+      "label": "Stat 1",
+      "default": "4.9★"
+    },
+    {
+      "type": "text",
+      "id": "stat_1_label",
+      "label": "Stat 1 Label",
+      "default": "Average Rating from 2,800+ Reviews"
+    },
+    {
+      "type": "text",
+      "id": "stat_2",
+      "label": "Stat 2",
+      "default": "98%"
+    },
+    {
+      "type": "text",
+      "id": "stat_2_label",
+      "label": "Stat 2 Label",
+      "default": "Customers Would Recommend"
+    },
+    {
+      "type": "text",
+      "id": "stat_3",
+      "label": "Stat 3",
+      "default": "30-Day"
+    },
+    {
+      "type": "text",
+      "id": "stat_3_label",
+      "label": "Stat 3 Label",
+      "default": "Money-Back Guarantee"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Social Proof"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,58 @@
+<section class="featured-section">
+  <div class="featured-grid">
+    <div class="featured-image">
+      {% if section.settings.product != blank %}
+        {% assign featured = all_products[section.settings.product] %}
+        {% if featured.featured_image %}
+          <img src="{{ featured.featured_image.src | img_url: '500x500' }}" alt="{{ featured.title }}">
+        {% else %}
+          💾
+        {% endif %}
+      {% else %}
+        💾
+      {% endif %}
+    </div>
+    <div class="featured-content">
+      <span class="featured-badge">{{ section.settings.badge_text }}</span>
+      <h2>{{ section.settings.product }}</h2>
+      <p>{{ section.settings.description }}</p>
+      <div class="specs">
+        <div class="spec-item">Dual-zone cooling technology</div>
+        <div class="spec-item">Works with any 12V car outlet</div>
+        <div class="spec-item">Can heat OR cool to exact temperatures</div>
+        <div class="spec-item">Ultra-quiet operation</div>
+      </div>
+      <div class="featured-price">$376.95</div>
+      <button class="btn btn-primary" style="width: 100%;">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Featured Product",
+  "settings": [
+    {
+      "type": "text",
+      "id": "product",
+      "label": "Product Name"
+    },
+    {
+      "type": "text",
+      "id": "badge_text",
+      "label": "Badge Text",
+      "default": "FEATURED"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Product Description"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Featured Product"
+    }
+  ]
+}
+{% endschema %}
